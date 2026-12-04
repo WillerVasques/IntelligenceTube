@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCpOSu4F9cqSjh1OgbmOT5cQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=WThOyfNsSZY",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=WThOyfNsSZY",
+          "publishedOn": "2026-12-03T22:00:35.000Z",
+          "wordCount": null,
+          "title": "Qual Linguagem de Programação Escolher em 2027 (Na Era da IA)",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=M472UAPIrFI",
           "author": null,
           "description": "",
