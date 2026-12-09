@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCpOSu4F9cqSjh1OgbmOT5cQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=r2fCLcHXpVI",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=r2fCLcHXpVI",
+          "publishedOn": "2026-12-08T22:00:25.000Z",
+          "wordCount": null,
+          "title": "O colapso da área de programação em 2027",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=WThOyfNsSZY",
           "author": null,
           "description": "",
