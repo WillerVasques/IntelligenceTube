@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCpOSu4F9cqSjh1OgbmOT5cQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=z3xNRe78_98",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=z3xNRe78_98",
+          "publishedOn": "2026-12-10T22:00:37.000Z",
+          "wordCount": null,
+          "title": "Eu Tenho Pena dos Devs Iniciantes em 2027",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=r2fCLcHXpVI",
           "author": null,
           "description": "",
@@ -157,16 +167,6 @@
           "publishedOn": "2026-11-11T23:58:10.000Z",
           "wordCount": null,
           "title": "TUDO DE COMBINATÓRIA E PROBABILIDADE PARA O ENEM 2026",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=iTAcymA6MYU",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=iTAcymA6MYU",
-          "publishedOn": "2026-11-11T00:12:38.000Z",
-          "wordCount": null,
-          "title": "FUNÇÕES PRO ENEM 2026: TUDO EM UMA ÚNICA AULA!",
           "imageUrl": null
         }
       ]
