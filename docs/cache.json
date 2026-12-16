@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCpOSu4F9cqSjh1OgbmOT5cQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=CuDrYvWJnsE",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=CuDrYvWJnsE",
+          "publishedOn": "2026-12-15T22:00:17.000Z",
+          "wordCount": null,
+          "title": "A Nova Onda Tech Já Começou (e ninguém tá preparado)",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=z3xNRe78_98",
           "author": null,
           "description": "",
@@ -117,16 +127,6 @@
           "publishedOn": "2026-11-17T12:06:59.000Z",
           "wordCount": null,
           "title": "A NOVA PLATAFORMA DO PRINCIPIA MATEMÁTICA ESTÁ ABSURDA! | BLACK 2026",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=Tfz4n8qZJ-U",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=Tfz4n8qZJ-U",
-          "publishedOn": "2026-11-16T12:14:18.000Z",
-          "wordCount": null,
-          "title": "ENEM 2026: O QUE FIZERAM COM A PROVA DE MATEMÁTICA?!",
           "imageUrl": null
         }
       ]
