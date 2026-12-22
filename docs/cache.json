@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCpOSu4F9cqSjh1OgbmOT5cQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=MH05MzDmEus",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=MH05MzDmEus",
+          "publishedOn": "2026-12-22T22:00:14.000Z",
+          "wordCount": null,
+          "title": "Escrever Código JÁ ERA... O Novo Mercado Dev em 2027",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=6CztNvmGgrU",
           "author": null,
           "description": "",
